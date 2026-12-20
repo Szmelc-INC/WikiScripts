@@ -9,7 +9,7 @@ Scripts, scrappers, and other CLI tools for scripting Wikipedia.org
 
 ```sh
 curl -fsSL https://szmelc-inc.github.io/SAUR/add | sudo bash   # once: adds [saur] to pacman.conf
-sudo pacman -S wikiscripts-git
+sudo pacman -S wikiscripts
 ```
 
 **Nix**:

@@ -13,7 +13,7 @@
       packages = forAllSystems (pkgs: rec {
         wikiscripts = pkgs.stdenvNoCC.mkDerivation {
           pname = "wikiscripts";
-          version = "0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
+          version = "0.1.0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
           src = ./.;
           nativeBuildInputs = [ pkgs.makeWrapper ];
           dontBuild = true;
